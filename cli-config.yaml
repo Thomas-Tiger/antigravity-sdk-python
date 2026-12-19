@@ -1,0 +1,6 @@
+# Hermes Agent config for my-harness — subset of cli-config.yaml.example.
+model:
+  provider: "auto"
+agent:
+  personalities:
+    my-harness: "Maintain an existing repo: triage what changed, benchmark, release-check, security-flag"
