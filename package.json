@@ -1,0 +1,63 @@
+{
+  "name": "my-harness",
+  "version": "0.1.0",
+  "description": "Maintain an existing repo: triage what changed, benchmark, release-check, security-flag",
+  "type": "module",
+  "bin": {
+    "my-harness": "bin/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "test": "node --test",
+    "doctor": "node bin/cli.js doctor",
+    "mcp": "node dist/mcp/server.js"
+  },
+  "dependencies": {
+    "@metaharness/kernel": "^0.1.0"
+  },
+  "keywords": [
+    "agent-harness",
+    "mcp",
+    "claude-code",
+    "openclaw",
+    "codex",
+    "copilot",
+    "hermes",
+    "pi-dev",
+    "prime-agent",
+    "ruflo"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "harness": {
+    "template": "vertical:repo-maintainer",
+    "memory": "agentdb",
+    "routing": "3-tier",
+    "marketplace": "powered-by",
+    "models": {
+      "barbarian": "deepseek/deepseek-v4-pro",
+      "scholar": "anthropic/claude-sonnet-4.6",
+      "sage": "anthropic/claude-opus-4.8"
+    },
+    "darwin": {
+      "enabled": false,
+      "surfaces": [
+        "planner",
+        "retryPolicy",
+        "toolPolicy"
+      ],
+      "generations": 10,
+      "sandbox": "mock"
+    },
+    "primitives": {
+      "cli": true,
+      "mcp": "local",
+      "memory": true,
+      "learning": false,
+      "witness": true,
+      "releaseGates": true
+    }
+  }
+}

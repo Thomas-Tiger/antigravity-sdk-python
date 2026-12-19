@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx my-harness*)",
+      "mcp__my-harness__*"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)"
+    ]
+  },
+  "mcpServers": {
+    "my-harness": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "my-harness@latest",
+        "mcp",
+        "start"
+      ]
+    }
+  }
+}

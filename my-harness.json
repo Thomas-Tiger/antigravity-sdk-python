@@ -1,0 +1,11 @@
+{
+  "my-harness": {
+    "command": "npx",
+    "args": [
+      "-y",
+      "my-harness@latest",
+      "mcp",
+      "start"
+    ]
+  }
+}
